@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="312" viewBox="0 0 1120 312" role="img" aria-labelledby="title">
+  <title id="title">Sirtler · @sirt-sirt</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111019"/>
+      <stop offset="1" stop-color="#19132C"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#493482" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#493482" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="window" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#1C1630"/>
+      <stop offset="1" stop-color="#13101F"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#C1ABFF" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="1118" height="310" rx="23"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <path d="M0 0h1120v312H0z" fill="url(#background)"/>
+    <ellipse cx="898" cy="146" rx="320" ry="250" fill="url(#glow)"/>
+    <path d="M648 0h472v312H648z" fill="url(#grid)"/>
+
+    <path d="M61 58h50" stroke="#BEA7FF" stroke-width="4" stroke-linecap="round"/>
+    <text x="54" y="166" fill="#F7F2FF" font-family="Segoe UI, Arial, sans-serif" font-size="108" font-weight="700" letter-spacing="-5">Sirtler</text>
+    <text x="63" y="219" fill="#C5AEFF" font-family="Consolas, Menlo, monospace" font-size="29">@sirt-sirt</text>
+
+    <rect x="751" y="65" width="280" height="167" rx="13" fill="#211935" stroke="#6E54AA" stroke-width="2"/>
+    <rect x="725" y="91" width="280" height="167" rx="13" fill="#0C0A13" fill-opacity=".52"/>
+    <rect x="716" y="84" width="280" height="167" rx="13" fill="url(#window)" stroke="#A68CE9" stroke-width="2"/>
+    <path d="M716 119h280" stroke="#554271"/>
+    <g fill="#B59BEA">
+      <circle cx="738" cy="102" r="3.5"/>
+      <circle cx="752" cy="102" r="3.5" opacity=".62"/>
+      <circle cx="766" cy="102" r="3.5" opacity=".38"/>
+    </g>
+    <path d="m772 152 26 24-26 24" fill="none" stroke="#C9B0FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="820" y="198" width="27" height="6" rx="3" fill="#C9B0FF"/>
+    <path d="M907 218h42m-23-12h23" stroke="#6B588F" stroke-width="2" stroke-linecap="round"/>
+    <g fill="none" stroke="#C9B0FF" stroke-opacity=".63" stroke-linecap="round">
+      <path d="M681 63h14m-7-7v14M1043 259h14m-7-7v14"/>
+      <path d="M674 229h9m-4.5-4.5v9M1055 87h9m-4.5-4.5v9" stroke-opacity=".34"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1118" height="310" rx="23" fill="none" stroke="#564471" stroke-width="2"/>
+</svg>
